@@ -1,0 +1,1 @@
+![](https://ordanssl.thewhall.com/themes/miniflat2/images/ordans-solar.png)
