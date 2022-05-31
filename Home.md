@@ -9,12 +9,20 @@ Actualmente las lecturas están solamente disponibles si:
 - Sacas las lecturas de producción, vertido y consumo de tu smart meter a través de mqtt o modbus y las tienes disponibles en node-red. En tal caso necesitarás un nodo función que transforme las lecturas del meter en BatterySlots que serán acumulados en el nodo de balance-neto-horario. 
 
 ## Prerequisitos
- - nodered
- - influxdb
- - grafana
+ - Lecturas de tu smart-meter.
+ - Nodered
+ - Influxdb
+ - Grafana
 
 ## Instalación
  
+Una vez instalado todo lo necesario especificado en pre-requisitos, puedes descargar el flujo actual de nodered e importarlo en tu nodered, los nodos actualizados están disponibles en nodered, e indexados en el propio flujo. 
 
 ## Configuración
 
+  * solax-cloud-api-client: 
+    Si vas a leer desde el api de solax cloud configura las propiedades del nodo del siguiente modo: 
+      * Api Token: es el token de la api que podras encontrar en el solax cloud en la sección servicios. 
+      * SN: corresponde al numero de serie de tu inversor. 
+      * Solax cloud endpoint: Dejar el valor por defecto. 
+      * Refresh Solax Cloud Api Endpoint: Número de segundos en los que las lecturas serán refrescadas, por defecto 300 segundos, 5 minutos para cada lectura. 
