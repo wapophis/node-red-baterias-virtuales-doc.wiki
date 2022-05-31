@@ -19,6 +19,8 @@ Actualmente las lecturas están solamente disponibles si:
 Una vez instalado todo lo necesario especificado en pre-requisitos, puedes descargar el flujo actual de nodered e importarlo en tu nodered, los nodos actualizados están disponibles en nodered, e indexados en el propio flujo. 
 
 ## Configuración
+  * esios-api-client: Es un cliente del api de esios, necesitaras un api-token que se puede pedir directamente a esios y que te enviarán por correo en un tiempo máximo de 24 horas. PDTE DE ENLACE. Dicho token te permite acceder al api de Red Eléctrica Española y traerse los precios.
+ ( Posiblemente se sustituya mas adelante por algún mecanismo que no requiera dicha autenticación si sigue disponible ) 
 
   * solax-cloud-api-client: 
     Si vas a leer desde el api de solax cloud configura las propiedades del nodo del siguiente modo: 
@@ -39,3 +41,8 @@ Una vez instalado todo lo necesario especificado en pre-requisitos, puedes desca
 |feededInWatsH  | Dato de vertido a red, obtenido de tu meter, será positivo cuando estés enviando energia a la red, y negativo cuando estés consumiendo energía de la red. La unidad de medida es Atios por hora |
 |consumedInWatsH| Energía consumida, formalmente es la diferencia entre la energia producida y la energia vertida.Medida en watios hora | 
 
+* virtualbattery-proxima-energia: Identifica la bateria virtual de proxima energia, sólo es necesario configurar el porcentaje aplicado en tu contrato como contrapartida por pérdidas. Para las primeras contrataciones fué del 5% y posteriormente de un 7.5%. De este dato se calculan los valores posteriores de perdidas que se mostrarán en el panel de grafana. 
+
+* influx-db-out-node: Este nodo permite guardar los datos en una base de datos temporal, que será necesaria para poder visualizar la información en grafana. Tendrás que especificar los datos de organización,servidor,bucket y medición. Se aconseja dejar todo a los valores por defecto a excepción de tu servidor que tendrás que configurarlo con las credenciales que previamente hayas utilizado en la instalación de influxdb.
+
+* grafana: Grafana se utilizará para tener las lecturas en pantalla, tendrás que importar el panel de grafana necesario y configurarlo para las medidas que hayas utilizado en el nodo de influx db. Si dejaste los valores por defecto no será necesaria configuración adicional. 
