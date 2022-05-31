@@ -46,3 +46,7 @@ Una vez instalado todo lo necesario especificado en pre-requisitos, puedes desca
 * influx-db-out-node: Este nodo permite guardar los datos en una base de datos temporal, que será necesaria para poder visualizar la información en grafana. Tendrás que especificar los datos de organización,servidor,bucket y medición. Se aconseja dejar todo a los valores por defecto a excepción de tu servidor que tendrás que configurarlo con las credenciales que previamente hayas utilizado en la instalación de influxdb.
 
 * grafana: Grafana se utilizará para tener las lecturas en pantalla, tendrás que importar el panel de grafana necesario y configurarlo para las medidas que hayas utilizado en el nodo de influx db. Si dejaste los valores por defecto no será necesaria configuración adicional. 
+
+## Enlaces de interés:
+* Flujo en nodered: https://flows.nodered.org/flow/286e33e132162ab116c26f92849d2973
+* Panel de grafana: https://t.me/grinchbateriavirtualtiemporeal/6
