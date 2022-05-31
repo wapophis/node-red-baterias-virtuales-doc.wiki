@@ -33,9 +33,9 @@ Una vez instalado todo lo necesario especificado en pre-requisitos, puedes desca
 
 |INPUT PAYLOAD | DESCRIPTION
 |---------------|:------------:|
-| readTimeStamp | TimeStamp of the adquired reading from the inverter, usually inverters send this field in the readings. ISO FORMATTED DATE STRING [2022-05-30T14:48:54].|
-|length         | Battery slot lenght in ms. |
-|producedInWatsH| Solar plant energy generation. Unit of measure: Wat per Hour|
-|feededInWatsH  | Feeded energy to the main network, positive values means solar to main network feeding. Negative values means main network to home feeding. Unit of measure: Wat per Hour |
-|consumedInWatsH| Consumed energy, formally the diference between producedInWatH and feededInWatsH. Unit of measure: Wat per Hour
+| readTimeStamp | Marca de tiempo a la cual corresponde la lectura. ISO FORMATTED DATE STRING [2022-05-30T14:48:54].|
+|length         | Cada slot de bateria representa una lectura discreta de tu meter, este campo especifica cada cuantos milisegundos se produce dicha lectura. |
+|producedInWatsH| Dato de producción de tu planta solar, obtenido de tu meter en watios por hora. Unit of measure: Wat per Hour|
+|feededInWatsH  | Dato de vertido a red, obtenido de tu meter, será positivo cuando estés enviando energia a la red, y negativo cuando estés consumiendo energía de la red. La unidad de medida es Atios por hora |
+|consumedInWatsH| Energía consumida, formalmente es la diferencia entre la energia producida y la energia vertida.Medida en watios hora | 
 
